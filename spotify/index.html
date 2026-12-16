@@ -1,0 +1,226 @@
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="spotify.css">
+</head>
+<body>
+
+    <!-- BARRA LATERAL -->
+    <aside class="sidebar">
+        <h1 class="logo">♫ Spotify</h1>
+
+        <nav>
+            <a href="#" class="active">⌂ Inicio</a>
+            <a href="#">⌕ Buscar</a>
+            <a href="biblioteca.html">▤ Tu biblioteca</a>
+        </nav>
+
+        <div class="sidebar-section">
+            <h3>Tu música</h3>
+            <a href="favoritos.html">♡ Tus favoritos</a>
+            <a href="#">＋ Crear playlist</a>
+        </div>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+
+        <!-- CABECERA -->
+        <header class="topbar">
+            <div class="navigation-buttons">
+                <button aria-label="Atrás">‹</button>
+                <button aria-label="Adelante">›</button>
+            </div>
+
+            <div class="profile">
+                <span class="avatar">U</span>
+                <span>Mi perfil</span>
+            </div>
+        </header>
+
+        <!-- BIENVENIDA -->
+        <section class="welcome">
+            <h2>¡Buenas noches!</h2>
+            <p>Tu música, tu mundo.</p>
+        </section>
+
+        <!-- ESCUCHADO RECIENTEMENTE -->
+        <section class="quick-access">
+            <h2>Escuchado recientemente</h2>
+
+            <div class="card-grid">
+
+                <article class="music-card">
+                    <img src="https://placehold.co/300x300/5038a8/ffffff?text=Album+1"
+                         alt="Portada del álbum 1">
+                    <div class="card-info">
+                        <h3>Mi playlist</h3>
+                        <p>Tus canciones favoritas</p>
+                    </div>
+                    <button class="play-button"
+                            aria-label="Reproducir Mi playlist">▶</button>
+                </article>
+
+                <article class="music-card">
+                    <img src="https://placehold.co/300x300/176b55/ffffff?text=Album+2"
+                         alt="Portada del álbum 2">
+                    <div class="card-info">
+                        <h3>Chill Vibes</h3>
+                        <p>Música para relajarte</p>
+                    </div>
+                    <button class="play-button"
+                            aria-label="Reproducir Chill Vibes">▶</button>
+                </article>
+
+                <article class="music-card">
+                    <img src="https://placehold.co/300x300/a83d52/ffffff?text=Album+3"
+                         alt="Portada del álbum 3">
+                    <div class="card-info">
+                        <h3>Lo mejor del pop</h3>
+                        <p>Grandes éxitos</p>
+                    </div>
+                    <button class="play-button"
+                            aria-label="Reproducir Lo mejor del pop">▶</button>
+                </article>
+
+                <article class="music-card">
+                    <img src="https://placehold.co/300x300/ba762b/ffffff?text=Album+4"
+                         alt="Portada del álbum 4">
+                    <div class="card-info">
+                        <h3>Modo fiesta</h3>
+                        <p>Ritmo para todo el día</p>
+                    </div>
+                    <button class="play-button"
+                            aria-label="Reproducir Modo fiesta">▶</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- HECHO PARA TI -->
+        <section class="recommendations">
+            <h2>Hecho para ti</h2>
+
+            <div class="card-grid">
+
+                <article class="album-card">
+                    <img src="https://placehold.co/300x300/243b65/ffffff?text=Daily+Mix"
+                         alt="Portada Daily Mix">
+                    <h3>Daily Mix</h3>
+                    <p>Una mezcla de tus artistas favoritos.</p>
+                </article>
+
+                <article class="album-card">
+                    <img src="https://placehold.co/300x300/67432f/ffffff?text=Acoustic"
+                         alt="Portada acústica">
+                    <h3>Acústicos</h3>
+                    <p>Canciones suaves para acompañarte.</p>
+                </article>
+
+                <article class="album-card">
+                    <img src="https://placehold.co/300x300/47284f/ffffff?text=Indie"
+                         alt="Portada indie">
+                    <h3>Indie Mix</h3>
+                    <p>Descubre nuevos sonidos.</p>
+                </article>
+
+                <article class="album-card">
+                    <img src="https://placehold.co/300x300/315c70/ffffff?text=Focus"
+                         alt="Portada Focus">
+                    <h3>Concentración</h3>
+                    <p>Música para enfocarte en tus tareas.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- NUEVA SECCIÓN: TOP 3 ROCK NACIONAL -->
+        <section class="top-rock">
+            <h2>🇦🇷 Top 3 del Rock Nacional</h2>
+            <p class="top-rock-subtitle">
+                Tres canciones para disfrutar del rock argentino.
+            </p>
+
+            <div class="top-rock-grid">
+
+                <!-- PUESTO 1 -->
+                <article class="top-rock-card">
+                    <span class="rock-number">01</span>
+                    <img
+                        src="https://placehold.co/300x300/5038a8/ffffff?text=AIRBAG"
+                        alt="Portada ilustrativa de Airbag"
+                    >
+                    <div class="rock-info">
+                        <h3>Por Mil Noches</h3>
+                        <p>Airbag</p>
+                        <span class="rock-tag">Rock argentino</span>
+                    </div>
+                </article>
+
+                <!-- PUESTO 2 -->
+                <article class="top-rock-card">
+                    <span class="rock-number">02</span>
+                    <img
+                        src="https://placehold.co/300x300/176b55/ffffff?text=INTOXICADOS"
+                        alt="Portada ilustrativa de Intoxicados"
+                    >
+                    <div class="rock-info">
+                        <h3>Nunca quise</h3>
+                        <p>Intoxicados</p>
+                        <span class="rock-tag">Rock nacional</span>
+                    </div>
+                </article>
+
+                <!-- PUESTO 3 -->
+                <article class="top-rock-card">
+                    <span class="rock-number">03</span>
+                    <img
+                        src="https://placehold.co/300x300/67432f/ffffff?text=SPINETTA"
+                        alt="Portada ilustrativa de Spinetta"
+                    >
+                    <div class="rock-info">
+                        <h3>Seguir viviendo sin tu amor</h3>
+                        <p>Luis Alberto Spinetta</p>
+                        <span class="rock-tag">Clásico argentino</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- REPRODUCTOR INFERIOR ORIGINAL -->
+    <footer class="player">
+
+        <div class="current-song">
+            <div class="mini-cover">♫</div>
+            <div>
+                <h4>Selecciona una canción</h4>
+                <p>Tu miniclon de Spotify</p>
+            </div>
+        </div>
+
+        <div class="player-controls">
+            <button aria-label="Anterior">◀|</button>
+            <button class="main-play" aria-label="Reproducir">▶</button>
+            <button aria-label="Siguiente">|▶</button>
+        </div>
+
+        <div class="volume">
+            <span>🔊</span>
+            <div class="volume-bar">
+                <div></div>
+            </div>
+        </div>
+
+    </footer>
+
+</body>
+</html>

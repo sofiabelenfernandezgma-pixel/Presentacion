@@ -1,0 +1,267 @@
+
+/* =========================================
+   PALETA DE COLORES
+   MODIFICA LOS COLORES AQUÍ
+========================================= */
+
+:root {
+    --color-principal: #7d59ff;
+    --color-secundario: #6308ad;
+    --color-fondo: #a198b9;
+    --color-texto: #222222;
+    --color-gris: #f0f0f0;
+    --color-tarjeta: #ffffff;
+}
+
+/* =========================================
+   CONFIGURACIÓN GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+/* =========================================
+   BARRA DE NAVEGACIÓN
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 15px 30px;
+    background-color: var(--color-tarjeta);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* LOGO */
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--color-principal);
+    cursor: pointer;
+}
+
+/* MENÚ */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: bold;
+    padding: 12px 18px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: var(--color-gris);
+}
+
+.menu .activo {
+    background-color: var(--color-principal);
+    color: white;
+}
+
+/* BUSCADOR */
+
+.buscador {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    background-color: var(--color-gris);
+    font-size: 15px;
+}
+
+.buscador:focus {
+    outline: 2px solid var(--color-principal);
+}
+
+/* PERFIL */
+
+.perfil {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--color-principal);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* =========================================
+   CONTENEDOR PRINCIPAL
+========================================= */
+
+.contenedor {
+    padding: 30px 35px;
+}
+
+.contenedor h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+/* =========================================
+   GALERÍA TIPO PINTEREST
+========================================= */
+
+.galeria {
+    columns: 5 200px;
+    column-gap: 20px;
+    width: 100%;
+}
+
+/* =========================================
+   TARJETAS
+========================================= */
+
+.card {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 20px;
+    background-color: var(--color-tarjeta);
+    border-radius: 16px;
+    overflow: hidden;
+    break-inside: avoid;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.20);
+}
+
+/* =========================================
+   IMÁGENES
+========================================= */
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+/* =========================================
+   INFORMACIÓN DE TARJETA
+========================================= */
+
+.info {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info h3 {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* =========================================
+   BOTÓN GUARDAR
+========================================= */
+
+.btn-guardar {
+    background-color: var(--color-principal);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 11px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-guardar:hover {
+    background-color: var(--color-secundario);
+    transform: scale(1.03);
+}
+
+/* =========================================
+   DISEÑO RESPONSIVE
+========================================= */
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    .galeria {
+        columns: 3 180px;
+    }
+
+    .navbar {
+        gap: 12px;
+        padding: 15px;
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .buscador {
+        min-width: 100px;
+    }
+
+    .contenedor {
+        padding: 20px 15px;
+    }
+
+    .contenedor h1 {
+        font-size: 23px;
+    }
+
+    .galeria {
+        columns: 2 130px;
+        column-gap: 12px;
+    }
+
+    .card {
+        margin-bottom: 12px;
+    }
+
+}
